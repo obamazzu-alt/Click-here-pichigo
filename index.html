@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Ichgoooo 🧸💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #1a0026, #330033);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+      color: white;
+    }
+
+    .stars {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: url("https://i.imgur.com/9a5F9bE.png");
+      background-size: cover;
+      animation: moveStars 60s linear infinite;
+      opacity: 0.4;
+    }
+
+    @keyframes moveStars {
+      from { background-position: 0 0; }
+      to { background-position: 1000px 1000px; }
+    }
+
+    .container {
+      position: relative;
+      margin-top: 60px;
+      animation: fadeIn 2s ease-in-out;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 30px;
+      color: #ff99ff;
+      margin-bottom: 15px;
+      animation: glow 2s infinite alternate;
+    }
+
+    #message {
+      font-size: 20px;
+      margin: 10px 20px;
+      min-height: 50px;
+      color: #ffd6ff;
+    }
+
+    img {
+      width: 250px;
+      margin-top: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px pink;
+      animation: bounce 2s infinite;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background: hotpink;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 20px deeppink;
+      animation: pulse 1.5s infinite;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 22px;
+      animation: fall 6s linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+
+    @keyframes bounce {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes glow {
+      from { opacity: 0.7; }
+      to { opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px hotpink; }
+      50% { box-shadow: 0 0 30px deeppink; }
+      100% { box-shadow: 0 0 10px hotpink; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+  <h1>Ichgoooo 🥹💗</h1>
+
+  <div id="message"></div>
+
+  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="Cute Teddy">
+
+  <br>
+
+  <button onclick="showLove()">Click Please 🥺✨</button>
+</div>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8b0c3bb0fd.mp3?filename=romantic-soft-piano-110624.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const text = "Aa jao na pichigoo khelne bas 1 game plzzzz 🧸🙏🏻💗";
+  let i = 0;
+
+  function typeWriter() {
+    if (i < text.length) {
+      document.getElementById("message").innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typeWriter, 60);
+    }
+  }
+
+  typeWriter();
+
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 6000);
+  }
+
+  setInterval(createHeart, 500);
+
+  function showLove() {
+    alert("Yayyy 🥹💗 Ichgoooo is the sweetest in the whole universe 🧸✨🌙");
+  }
+</script>
+
+</body>
+</html>
